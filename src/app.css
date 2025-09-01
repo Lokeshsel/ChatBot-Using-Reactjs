@@ -1,0 +1,32 @@
+/*
+basic css propery for change height ,width, color and other styling
+if you want to change view of chatbot than you can override class css as per your requirement
+*/
+
+#root {
+  background-color: rgba(250, 245, 245, 0.13);
+  height: 100%;
+}
+
+.react-chatbot-kit-chat-container {
+  background-color: brown;
+  width: 100%;
+  height: auto;
+  
+
+}
+
+.react-chatbot-kit-chat-message-container {
+  height: 600px;
+  color: rgb(25, 24, 26);
+}
+.react-chatbot-kit-chat-bot-message {
+  margin-left: 0px;
+  
+}
+.react-chatbot-kit-chat-input-container {
+  position: relative;
+  
+}
+
+
